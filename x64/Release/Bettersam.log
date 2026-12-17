@@ -1,0 +1,5 @@
+﻿C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141_xp\Toolset.targets(39,5): warning MSB8051: Support for targeting Windows XP is deprecated and will not be present in future releases of Visual Studio. Please see https://go.microsoft.com/fwlink/?linkid=2023588 for more information.
+  pch.cc
+  pcdll.cc
+     Creating library D:\Bettersam\x64\Release\Bettersam.lib and object D:\Bettersam\x64\Release\Bettersam.exp
+  Bettersam.vcxproj -> D:\Bettersam\x64\Release\Bettersam.dll
